@@ -34,3 +34,15 @@
 [submodule "m"]
 	path = m
 	url = https://github.com/bruak/push_swap.git
+[submodule "minishell"]
+	path = minishell
+	url = https://github.com/bruak/minishell.git
+[submodule "philosophers"]
+	path = philosophers
+	url = https://github.com/bruak/42-philosophers_dinner_problem.git
+[submodule "netpract"]
+	path = netpract
+	url = https://github.com/bruak/42-philosophers_dinner_problem.git
+[submodule "netpractice"]
+	path = netpractice
+	url = https://github.com/bruak/42-philosophers_dinner_problem.git
