@@ -7,3 +7,18 @@
 [submodule "ft_irc"]
 	path = ft_irc
 	url = https://github.com/TufanKurukaya/ft_irc.git
+[submodule "CPP_09"]
+	path = CPP_09
+	url = https://github.com/bruak/CPP_09.git
+[submodule "CPP_08"]
+	path = CPP_08
+	url = https://github.com/bruak/CPP_08.git
+[submodule "CPP_07"]
+	path = CPP_07
+	url = https://github.com/bruak/CPP_07.git
+[submodule "CPP_06"]
+	path = CPP_06
+	url = https://github.com/bruak/CPP_06.git
+[submodule "CPP_05"]
+	path = CPP_05
+	url = https://github/com/bruak/CPP_05.git
